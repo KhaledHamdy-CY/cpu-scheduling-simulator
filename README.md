@@ -54,7 +54,3 @@ python -m unittest
 ## Possible future work
 
 Multilevel Feedback Queue, I/O bursts, process states, and multi-core simulation.
-
-## Screenshots
-
-(add screenshots here)
